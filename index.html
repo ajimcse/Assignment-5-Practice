@@ -30,13 +30,13 @@
             </div>
         </nav>
         <div class="flex justify-center pt-10 gap-5 ">
-            <button class="btn ">Donation</button>
-            <button class="btn">History</button>
+            <button id="donetion-bnt" class="btn ">Donation</button>
+            <button id="history-btn" class="btn">History</button>
         </div>
     </header>
-    <main class="">
+    <main id="donete-container">
         <!-- card 1 -->
-        <section>
+        <section >
             <div class="bg-base-100 rounded-xl p-6 pt-10">
                 <div class="flex flex-col lg:flex-row gap-10">
 
@@ -78,8 +78,8 @@
             </div>
         </section>
         <!-- card 2 -->
-        <section>
-            <div class="bg-base-100 rounded-xl p-6">
+        <section  >
+            <div class="bg-base-100 rounded-xl p-6 pt-10">
                 <div class="flex flex-col lg:flex-row gap-10">
 
                     <!-- Image -->
@@ -90,10 +90,10 @@
                     <!-- Content -->
                     <div class="w-full lg:w-1/2 space-y-10">
 
-                        <button class="btn btn-sm   mb-20 text-lg">
+                        <h3 class="btn btn-sm   mb-20 text-lg">
                             <img src="./assets/coin.png" alt="">
-                            0 BDT
-                        </button>
+                            <span id="donetion-total-amount2">100</span> BDT
+                        </h3>
 
                         <h1 class="text-2xl font-bold">
                             Donate for Flood Relief in Feni,Bangladesh
@@ -108,7 +108,7 @@
                             Please consider making a donation to support these brave individuals in their time of need.
                         </p>
 
-                        <input type="number" placeholder="Write Donation Amount"
+                        <input id="doneat-input-value2" type="number" placeholder="Write Donation Amount"
                             class="input input-bordered w-full mb-4" />
 
                         <button id="donate-btn2" class="btn btn-success w-full mt-20">
@@ -121,8 +121,8 @@
             </div>
         </section>
         <!-- card 3 -->
-        <section class>
-            <div class="bg-base-100 rounded-xl p-6">
+        <section  >
+            <div class="bg-base-100 rounded-xl p-6 pt-10">
                 <div class="flex flex-col lg:flex-row gap-10">
 
                     <!-- Image -->
@@ -133,10 +133,10 @@
                     <!-- Content -->
                     <div class="w-full lg:w-1/2 space-y-10">
 
-                        <button class="btn btn-sm   mb-20 text-lg">
+                        <h3 class="btn btn-sm   mb-20 text-lg">
                             <img src="./assets/coin.png" alt="">
-                            0 BDT
-                        </button>
+                            <span id="donetion-total-amount3">1500</span> BDT
+                        </h3>
 
                         <h1 class="text-2xl font-bold">
                             Aid for Injured in the Quota Movement
@@ -151,10 +151,10 @@
                             Please consider making a donation to support these brave individuals in their time of need.
                         </p>
 
-                        <input type="number" placeholder="Write Donation Amount"
+                        <input id="doneat-input-value3" type="number" placeholder="Write Donation Amount"
                             class="input input-bordered w-full mb-4" />
 
-                        <button class="btn btn-success w-full mt-20">
+                        <button id="donate-btn3" class="btn btn-success w-full mt-20">
                             Donate Now
                         </button>
 
@@ -163,7 +163,12 @@
                 </div>
             </div>
         </section>
+        <!--  -->
+       
     </main>
+     <div id="donete-history" class="hidden">
+           
+        </div>
     <script src="./js/index.js"></script>
 </body>
 
