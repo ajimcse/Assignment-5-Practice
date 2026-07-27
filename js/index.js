@@ -21,6 +21,19 @@ document.getElementById('donate-btn').addEventListener('click', function () {
     const totalAmount = inputBalance + donateFSDBalance
     document.getElementById('donetion-total-amount').innerText = totalAmount;
     document.getElementById('doneat-input-value').value = "";
+
+    const donateHistory = document.createElement('div');
+    donateHistory.innerHTML = `
+        <div class="bg-white p-3 rounded-lg shadow mt-3">
+             <h1 class="text-2xl font-bold">
+                ${inputBalance} Tk Donate for Flood at Noakhali, Bangladesh
+             </h1>
+             <p class="text-sm mt-2">
+                Date: ${new Date().toLocaleString()}
+            </p>
+         </div>`
+         const historyAddNow = document.getElementById('donete-history')
+         historyAddNow.appendChild(donateHistory)
 });
 
 document.getElementById('donate-btn2').addEventListener('click', function () {
@@ -46,6 +59,20 @@ document.getElementById('donate-btn2').addEventListener('click', function () {
     const totalAmount = inputBalance2 + donateFSDBalance2;
     document.getElementById('donetion-total-amount2').innerText = totalAmount;
     document.getElementById('doneat-input-value2').value = ''
+
+    const donateHistory = document.createElement('div')
+    donateHistory.innerHTML = `
+       <div class="bg-white p-3 rounded-lg shadow mt-3">
+            <h1 class="text-2xl font-bold">
+                ${inputBalance2} Tk Donate for Flood Relief in Feni,Bangladesh
+            </h1>
+             <p class="text-sm mt-2">
+                Date: ${new Date().toLocaleString()}
+            </p>
+        </div>
+    `
+    const historyAddNow = document.getElementById('donete-history');
+    historyAddNow.appendChild(donateHistory)
 });
 
 document.getElementById('donate-btn3').addEventListener('click', function () {
@@ -71,4 +98,94 @@ document.getElementById('donate-btn3').addEventListener('click', function () {
     const totalAmount = inputBalance3 + donateFSDBalance3;
     document.getElementById('donetion-total-amount3').innerText = totalAmount;
     document.getElementById('doneat-input-value3').value = ''
+
+    const donateHistory = document.createElement('div')
+
+    donateHistory.innerHTML = `
+       <div class="bg-white p-3 rounded-lg shadow mt-3">
+            <h1 class="text-2xl font-bold">
+                ${inputBalance3} Tk Donated for Flood Relief in Feni, Bangladesh
+            </h1>
+             <p class="text-sm mt-2">
+                Date: ${new Date().toLocaleString()}
+            </p>
+        </div>
+    `
+    const historyAddNow = document.getElementById('donete-history')
+    historyAddNow.appendChild(donateHistory)
 })
+
+// const donaetionButton = document.getElementById('donetion-btn');
+// const historyButton = document.getElementById('history-btn');
+
+// donaetionButton.addEventListener('click', function () {
+//     donaetionButton.classList.add(
+//         'bg-indigo-600',
+//         'bg-lime-300',
+//         'text-white',
+//         'hover:bg-indigo-700',
+//         'hover:bg-lime-400'
+//     )
+//     historyButton.classList.remove(
+//         'bg-indigo-600',
+//         'bg-lime-300',
+//         'text-white',
+//         'hover:bg-indigo-700',
+//         'hover:bg-lime-400'
+//     )
+//     document.getElementById('donete-history').classList.add('hidden')
+
+//     document.getElementById('donete-container').classList.remove('hidden');
+
+// })
+
+// historyButton.addEventListener('click', function () {
+
+//     historyButton.classList.add(
+//         'bg-indigo-600',
+//         'bg-lime-300',
+//         'text-white',
+//         'hover:bg-indigo-700',
+//         'hover:bg-lime-400'
+//     )
+//     donaetionButton.classList.remove(
+//         'bg-indigo-600',
+//         'bg-lime-300',
+//         'text-white',
+//         'hover:bg-indigo-700',
+//         'hover:bg-lime-400'
+//     )
+//     document.getElementById('donete-container').classList.add('hidden');
+//     document.getElementById('donete-history').classList.remove('hidden')
+// })
+
+const donaetionButton = document.getElementById('donetion-btn');
+const historyButton = document.getElementById('history-btn');
+
+function activeButton(activeBtn, inactiveBtn) {
+    activeBtn.classList.add(
+        'bg-indigo-600',
+        'bg-lime-300',
+        'text-white',
+        'hover:bg-indigo-700',
+        'hover:bg-lime-400'
+    );
+
+    inactiveBtn.classList.remove(
+        'bg-indigo-600',
+        'bg-lime-300',
+        'text-white',
+        'hover:bg-indigo-700',
+        'hover:bg-lime-400'
+    );
+}
+
+donaetionButton.addEventListener('click', function () {
+    activeButton(donaetionButton, historyButton);
+    toggleSection('donete-container', 'donete-history');
+});
+
+historyButton.addEventListener('click', function () {
+    activeButton(historyButton, donaetionButton);
+    toggleSection('donete-history', 'donete-container');
+});
